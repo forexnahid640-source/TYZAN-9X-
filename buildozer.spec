@@ -4,7 +4,6 @@
 # See the end of the file for more details and warnings about common mistakes.
 
 [app]
-android.skip_update = True
 
 # (str) Title of your application
 title = TYZAN
